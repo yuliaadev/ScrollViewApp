@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:background="#075E54"
+        android:orientation="horizontal"
+        android:padding="10dp"
+        android:gravity="center_vertical">
+
+        <ImageView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:src="@drawable/outline_arrow_back_24"
+            app:tint="#FFFFFF"
+            android:layout_marginEnd="10dp"/>
+        <ImageView
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/outline_account_circle_24"
+            app:tint="#FFFFFF"
+            android:layout_marginEnd="18sp"/>
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Mbak Seblak"
+            android:textColor="#FFFFFF"
+            android:textSize="18dp"/>
+
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/outline_videocam_24"
+            app:tint="#FFFFFF"
+            android:layout_marginEnd="15dp"/>
+
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/outline_call_24"
+            app:tint="#FFFFFF"
+            android:layout_marginEnd="15dp"/>
+
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/baseline_more_vert_24"
+            app:tint="#FFFFFF"/>
+
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#F5F5F5">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="10dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="hai kak, mau pesen apa?"
+                android:background="#FFFFFF"
+                android:padding="10dp"
+                android:layout_margin="5dp"
+                android:layout_gravity="start"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="seblak 1 porsi ya mbak"
+                android:background="#DCF8C6"
+                android:padding="10dp"
+                android:layout_margin="5dp"
+                android:layout_gravity="end"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="level pedes berapa kak?"
+                android:background="#FFFFFF"
+                android:padding="10dp"
+                android:layout_margin="5dp"
+                android:layout_gravity="start"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="level 3 aja mbak"
+                android:background="#DCF8C6"
+                android:padding="10dp"
+                android:layout_margin="5dp"
+                android:layout_gravity="end"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="isiannya mau apa aja kak?"
+                android:background="#FFFFFF"
+                android:padding="10dp"
+                android:layout_margin="5dp"
+                android:layout_gravity="start"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="kaya biasa mbak, oiya jamur enoki masih ada?"
+                android:background="#DCF8C6"
+                android:padding="10dp"
+                android:layout_margin="5dp"
+                android:layout_gravity="end"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="masih kak, mau ditambah?"
+                android:background="#FFFFFF"
+                android:padding="10dp"
+                android:layout_margin="5dp"
+                android:layout_gravity="start"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="mau mbak, request telor diaduk yaa"
+                android:background="#DCF8C6"
+                android:padding="10dp"
+                android:layout_margin="5dp"
+                android:layout_gravity="end"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="oke kak, minumnya sekalian?"
+                android:background="#FFFFFF"
+                android:padding="10dp"
+                android:layout_margin="5dp"
+                android:layout_gravity="start"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="air es 1 ya, buatkan dulu mbak aku otw ini"
+                android:background="#DCF8C6"
+                android:padding="10dp"
+                android:layout_margin="5dp"
+                android:layout_gravity="end"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="oke siap, ditunggu yaa"
+                android:background="#FFFFFF"
+                android:padding="10dp"
+                android:layout_margin="5dp"
+                android:layout_gravity="start"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="makasih mbak"
+                android:background="#DCF8C6"
+                android:padding="10dp"
+                android:layout_margin="5dp"
+                android:layout_gravity="end"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="sama-sama"
+                android:background="#FFFFFF"
+                android:padding="10dp"
+                android:layout_margin="5dp"
+                android:layout_gravity="start"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:background="#EDEDED">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:background="@drawable/chat_input"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="8dp">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/outline_sticker_24"
+                android:layout_marginEnd="8dp"/>
+
+            <EditText
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:hint="Ketik pesan"
+                android:background="@null"
+                android:paddingVertical="10dp"/>
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/outline_attach_file_24"
+                android:layout_marginEnd="8dp"/>
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/outline_photo_camera_24"
+                android:layout_marginEnd="8dp"/>
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/outline_mic_24"
+                android:layout_marginEnd="8dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+</LinearLayout>
